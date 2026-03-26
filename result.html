@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Result - KrishiMitra</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="logo">🌿</div>
+      <h1>KrishiMitra</h1>
+      <p>Smart Farming Advisory System</p>
+    </div>
+    <div class="card">
+      <h3>Detection Result</h3>
+      <div class="image-section">
+        <img src="/{{ image_path }}" class="leaf-img" alt="Uploaded Leaf">
+        <p class="image-label">Uploaded Leaf Image</p>
+      </div>
+      <div class="result-box">
+        <div class="result-row">
+          <span class="result-label">🌿 Disease Detected:</span>
+          <span class="result-value">{{ disease }}</span>
+        </div>
+        <div class="result-row">
+          <span class="result-label">📊 Confidence:</span>
+          <span class="result-value confidence">{{ confidence }}%</span>
+        </div>
+      </div>
+      <div class="remedy-box">
+        <h3 class="remedy-title">💊 Recommended Action</h3>
+        <p class="remedy-text">{{ remedy_en }}</p>
+      </div>
+      <a href="/" class="btn">🔄 Detect Another Leaf</a>
+    </div>
+    <div class="footer">
+      <p>KrishiMitra — Helping farmers with AI</p>
+    </div>
+  </div>
+</body>
+</html>
